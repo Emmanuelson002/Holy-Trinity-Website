@@ -1,0 +1,471 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Holy Trinity Secondary School, Kenema, Sierra Leone. Discover our history, academic community and school life.">
+  <meta name="theme-color" content="#101f42">
+
+  <title>Holy Trinity Secondary School | Kenema</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <span>HOLY TRINITY SECONDARY SCHOOL</span>
+    <span>KENEMA, SIERRA LEONE</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <a href="#home" class="brand">
+      <img src="images/school-logo.png" alt="Holy Trinity School Crest" class="school-logo">
+
+      <div class="brand-text">
+        <h2>HOLY TRINITY</h2>
+        <small>SECONDARY SCHOOL</small>
+      </div>
+    </a>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation"
+      aria-expanded="false"
+      aria-controls="navigation"
+    >☰</button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#history">Our History</a>
+      <a href="#academics">Academics</a>
+      <a href="#admissions">Admissions</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#news">News</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <span class="eyebrow">WELCOME TO OUR SCHOOL</span>
+
+        <h1>
+          HOLY TRINITY
+          <span>SECONDARY SCHOOL</span>
+        </h1>
+
+        <p class="hero-location">KENEMA · SIERRA LEONE</p>
+
+        <p class="hero-description">
+          Welcome to Holy Trinity Secondary School, an institution
+          with a proud educational history and a commitment to
+          learning, discipline, knowledge and the development
+          of responsible future leaders.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#about" class="btn btn-gold">DISCOVER OUR SCHOOL</a>
+          <a href="#contact" class="btn btn-outline">CONTACT US</a>
+        </div>
+
+      </div>
+
+      <div class="hero-emblem">
+        <img src="images/school-logo.png" alt="Holy Trinity School Emblem">
+      </div>
+
+      <div class="hero-decoration"></div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+
+      <div class="section-heading">
+        <span>GET TO KNOW US</span>
+        <h2>Welcome to Holy Trinity</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="welcome">
+
+        <p class="welcome-text">
+          Holy Trinity Secondary School is located in Kenema,
+          Sierra Leone. Established in 1964, the school has a
+          long educational history and a tradition connected
+          to the development of education in the region.
+        </p>
+
+        <p class="welcome-text">
+          Over the years, the institution has been shaped by
+          the contributions of its founders, school leaders,
+          teachers, students, parents and the wider community.
+          Their work forms an important part of the school's
+          story and heritage.
+        </p>
+
+        <p class="welcome-text">
+          We believe education goes beyond the classroom.
+          It involves developing knowledge, building character,
+          encouraging responsibility and preparing young people
+          for the opportunities and challenges of the future.
+        </p>
+
+        <div class="motto">
+          <img src="images/school-logo.png" alt="School crest">
+
+          <div>
+            <h3>OUR SCHOOL MOTTO</h3>
+            <p>INTER MUTANDA CONSTANTIA</p>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- HISTORY SECTION -->
+    <section class="section history-section" id="history">
+
+      <div class="section-heading">
+        <span>OUR HERITAGE</span>
+        <h2>Discover Our Rich History</h2>
+        <div class="gold-line"></div>
+
+        <p class="section-intro">
+          More than six decades of educational history in Kenema.
+        </p>
+      </div>
+
+      <div class="history-content">
+
+        <div class="history-year">
+          <span>1964</span>
+          <small>OUR BEGINNING</small>
+        </div>
+
+        <div class="history-text">
+
+          <h3>The Founding of Holy Trinity</h3>
+
+          <p>
+            Holy Trinity Secondary School was established in
+            September 1964 in Kenema, Sierra Leone, by Irish
+            Holy Ghost Catholic missionaries, also known as
+            the Spiritans. It was founded as a Catholic boys'
+            secondary school and became part of the educational
+            work of the Catholic Church in the region.
+          </p>
+
+          <p>
+            The school was founded under the leadership of
+            Reverend Father S.B. O'Sullivan C.S.Sp., who served
+            as its first principal. Other Spiritan priests,
+            including Reverend Father Michael Corbett,
+            Father Macnamara and Father MacMahon, also
+            contributed to its early development.
+          </p>
+
+          <h3>The Early Years and Leadership</h3>
+
+          <p>
+            The school's early history was closely connected
+            to the dedication of its founding missionaries,
+            who helped establish the institution and its
+            educational direction. Their contribution formed
+            the foundation upon which later generations of
+            school leaders and teachers continued to build.
+          </p>
+
+          <h3>A Historic Milestone in Indigenous Leadership</h3>
+
+          <p>
+            An important chapter in the school's history began
+            in August 1978, when Mr. Peter Joseph Gogra became
+            its first indigenous principal. He later became
+            substantive principal in September 1981.
+          </p>
+
+          <p>
+            His appointment represented a significant moment
+            in the school's administrative history. Mr. Gogra
+            served the institution for nearly three decades,
+            until his passing in May 2010. His years of service
+            remain an important part of the school's heritage.
+          </p>
+
+          <h3>Administrative Development in 2006</h3>
+
+          <p>
+            Another important development took place in 2006,
+            when the Junior Secondary School (JSS) and Senior
+            Secondary School (SSS) were separated into different
+            administrations. This marked a new chapter in the
+            organisation and administration of the institution.
+          </p>
+
+          <h3>A Legacy That Continues</h3>
+
+          <p>
+            Since its establishment, Holy Trinity Secondary
+            School has remained part of the educational story
+            of Kenema. Its history reflects the contributions
+            of generations of missionaries, principals,
+            teachers, students, parents and members of the
+            wider school community.
+          </p>
+
+          <p>
+            The story of Holy Trinity is not only about its
+            establishment but also about the people who have
+            contributed to its journey. Their dedication and
+            service form part of the institution's heritage.
+          </p>
+
+          <p>
+            As the school looks towards the future, its history
+            serves as a reminder of the importance of education,
+            responsibility, service and the continued development
+            of young people.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="history-timeline">
+
+        <div class="timeline-item">
+          <span>1964</span>
+          <h3>School Established</h3>
+          <p>Holy Trinity Secondary School was founded in Kenema.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>1978</span>
+          <h3>Indigenous Principal</h3>
+          <p>Mr. Peter Joseph Gogra became the first indigenous principal.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>1981</span>
+          <h3>Substantive Principal</h3>
+          <p>Mr. Gogra became substantive principal.</p>
+        </div>
+
+        <div class="timeline-item">
+          <span>2006</span>
+          <h3>Administrative Change</h3>
+          <p>JSS and SSS became separate administrations.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ACADEMICS SECTION -->
+    <section class="section information" id="academics">
+
+      <div class="section-heading">
+        <span>LEARNING AND DEVELOPMENT</span>
+        <h2>Our Academic Community</h2>
+        <div class="gold-line"></div>
+
+        <p class="section-intro">
+          Education, personal growth and the development of knowledge
+          remain important parts of school life.
+        </p>
+      </div>
+
+      <div class="cards">
+
+        <article class="info-card">
+          <div class="card-icon">📚</div>
+          <h3>Academic Learning</h3>
+          <p>
+            Encouraging students to develop knowledge,
+            understanding and the skills needed for further education.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">🎓</div>
+          <h3>Student Development</h3>
+          <p>
+            Supporting discipline, confidence, responsibility
+            and positive character among students.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">🏫</div>
+          <h3>School Community</h3>
+          <p>
+            Building a learning environment where students,
+            teachers and the wider community can work together.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ADMISSIONS SECTION -->
+    <section class="section admission-banner" id="admissions">
+
+      <div>
+        <span>JOIN OUR SCHOOL COMMUNITY</span>
+
+        <h2>Admissions Information</h2>
+
+        <p>
+          Interested in becoming part of Holy Trinity Secondary School?
+          Contact the school administration for information about
+          admission procedures and requirements.
+        </p>
+      </div>
+
+      <a href="#contact" class="btn btn-gold">MAKE AN ENQUIRY</a>
+
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="section gallery-section" id="gallery">
+
+      <div class="section-heading">
+        <span>SCHOOL LIFE</span>
+        <h2>Our School Gallery</h2>
+        <div class="gold-line"></div>
+
+        <p class="section-intro">
+          A space to celebrate our school, students, activities
+          and special moments.
+        </p>
+      </div>
+
+      <div class="gallery-grid">
+
+        <div class="gallery-placeholder">
+          <span>🏫</span>
+          <p>School Environment</p>
+        </div>
+
+        <div class="gallery-placeholder">
+          <span>📖</span>
+          <p>Learning and Education</p>
+        </div>
+
+        <div class="gallery-placeholder">
+          <span>🎓</span>
+          <p>Student Achievement</p>
+        </div>
+
+      </div>
+
+      <p class="gallery-note">
+        Official school photographs can be added to this gallery.
+      </p>
+
+    </section>
+
+    <!-- NEWS SECTION -->
+    <section class="section information" id="news">
+
+      <div class="section-heading">
+        <span>STAY CONNECTED</span>
+        <h2>School News and Updates</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="news-card">
+
+        <div class="news-icon">📰</div>
+
+        <div>
+          <h3>Welcome to Our Official Website</h3>
+
+          <p>
+            Visit this website for school information,
+            announcements and future updates from
+            Holy Trinity Secondary School.
+          </p>
+
+          <span>HOLY TRINITY SECONDARY SCHOOL · KENEMA</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact" id="contact">
+
+      <div class="section-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Contact Our School</h2>
+        <div class="gold-line"></div>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-card">
+          <span>📍</span>
+          <h3>Our Location</h3>
+          <p>Kenema, Sierra Leone</p>
+        </div>
+
+        <div class="contact-card">
+          <span>🏫</span>
+          <h3>Institution</h3>
+          <p>Holy Trinity Secondary School</p>
+        </div>
+
+        <div class="contact-card">
+          <span>✉️</span>
+          <h3>Enquiries</h3>
+          <p>Contact the school administration for enquiries.</p>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <img src="images/school-logo.png" alt="Holy Trinity School Crest">
+
+    <h3>HOLY TRINITY SECONDARY SCHOOL</h3>
+
+    <p>Kenema, Sierra Leone</p>
+
+    <div class="footer-line"></div>
+
+    <p>INTER MUTANDA CONSTANTIA</p>
+
+    <small>
+      © <span id="year"></span> Holy Trinity Secondary School.
+      All Rights Reserved.
+    </small>
+
+  </footer>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
